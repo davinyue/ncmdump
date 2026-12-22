@@ -1,5 +1,5 @@
 *.exe
-ncmdump
+/ncmdump
 
 .vscode
 .idea
@@ -7,3 +7,5 @@ ncmdump
 build
 
 cmake-build-*
+
+vcpkg_installed
